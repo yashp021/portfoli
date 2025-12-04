@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- css -->
+    <style>
+        .header{
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 35px 12%;
+            background: black;
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            }
+        .logo{
+            font-size: 20px;
+            color: white;
+            font-weight: 600;
+            }
+        span{
+            color: orangered;
+            }
+        .navbar a{
+            font-size: 15px;
+            color: aliceblue;
+            font-weight: 500;
+            margin: 0 20px;
+            border-bottom: 3px solid transparent;
+
+            }
+        .Contact{
+            padding: 10px 20px;
+            background-color: white;
+            color: black;
+            border-bottom: 3px solid transparent;
+            border-radius:8px;
+            font-size: 15px;
+            font-weight: 600;
+            }
+
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            /* background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); */
+            color: #333;
+        }
+        .container {
+            width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        h1 {
+            /* text-align: center; */
+            color: #000000;
+        }
+        .card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .card h3 {
+            color: #000000;
+        }
+        .card p {
+            color: #000000;
+            margin-top: 20PX;
+            text-align: justify;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <!--nav bar-->
+        <a href="#" class="logo"><span>YASH</span>PATEL</a>
+            <nav class="navbar">
+                <a href="index.html" class="active">Portfolio</a>
+                <a href="about.html" class="active">About US</a>
+                <!-- <a href="#" class="active">Experience</a> -->
+                <a href="portfolio.html" class="active">Projects</a>
+                <a href="education.html" class="active">Education</a>
+            </nav>
+
+        <a href="contact.html" class="Contact">Contact Me</a>
+    </header>
+    <div class="container">
+        <h1 style="font-size: 55px;" ><span>My</span><br></span>Education</h1>
+        <div class="cards">
+            <div class="card">
+                <h3>Bachelor of Engineering in <span>Computer Science</span></h3>
+                <p>GTU University</p>
+                <p>This degree program provided a comprehensive foundation in computer science and engineering principles. Throughout the course, I gained extensive knowledge in programming, data structures, algorithms, computer networks, and software engineering. The curriculum included hands-on projects and practical lab sessions, which helped develop my problem-solving skills and technical proficiency. Key areas of focus included artificial intelligence, database management systems, operating systems, and web development. I also completed a capstone project that involved designing and implementing a robust software application, which further honed my skills in project management and teamwork. This program equipped me with the necessary tools and experience to excel in the field of computer science and pursue a successful career in technology.</p>
+            </div>
+            <div class="card">
+                <h3> Post Graduation Diploma in <span>Information Technology Solutions</span></h3>
+                <p>HUMBER COLLEGE</p>
+                <p>Configure database systems to meet data collection and client goals.
+                    Design customized software using data structures and design patterns to meet design goals.
+                    Fix system configurations across operating systems to address IT challenges.
+                    Analyze data and industry trends to inform IT design solutions.
+                    Capture software requirements for information exchange to facilitate software design.
+                    Create service-oriented architecture and enterprise applications to meet clients’ IT needs.
+                    Apply project management skills to plan and execute IT projects to required specifications.
+                    Integrate software to strategically create original IT solutions.</p>
+            </div>
+            <!-- <div class="card">
+                <h3>PhD in Artificial Intelligence</h3>
+                <p>LMN University</p>
+                <p>Curabitur in arcu nec sapien faucibus bibendum et nec arcu. Integer laoreet sollicitudin metus, et consequat metus aliquam id.</p>
+            </div> -->
+        </div>
+    </div>
+      <!-- inline css-->  
+      <section class="link">
+        <h2 style="color: black;">Social Account</h2>
+        <p>Visit my <a href="https://github.com/yashp021" target="_blank">Github</a> profile for more information.</p>
+    </section>
+
+    <!--   footer     -->
+    <footer class="footer"> 
+
+        <p class="copyright">&copy; 2024 Yash Patel | All rights reserved</p>
+
+    </footer>
+</body>
+</html>

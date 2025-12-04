@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- css -->
+    <style>
+        .header{
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 35px 12%;
+            background: black;
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            }
+        .logo{
+            font-size: 20px;
+            color: white;
+            font-weight: 600;
+            }
+        span{
+            color: orangered;
+            font-weight: bold;
+            }
+        .navbar a{
+            font-size: 15px;
+            color: aliceblue;
+            font-weight: 500;
+            margin: 0 20px;
+            border-bottom: 3px solid transparent;
+
+            }
+        .Contact{
+            padding: 10px 20px;
+            background-color: white;
+            color: black;
+            border-bottom: 3px solid transparent;
+            border-radius:8px;
+            font-size: 15px;
+            font-weight: 600;
+            }
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: black;
+        }
+        .container {
+            max-width: 1100px;
+            height: 450px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            /* color: #ff6f61; */
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, textarea {
+            margin-top: 5px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        input[type="submit"] {
+            margin-top: 20px;
+            background-color: #f1690e;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        input[type="submit"]:hover {
+            background-color: #000000;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <!--nav bar-->
+        <a href="#" class="logo"><span>YASH</span>PATEL</a>
+            <nav class="navbar">
+                <a href="index.html" class="active">Portfolio</a>
+                <a href="about.html" class="active">About US</a>
+                <!-- <a href="#" class="active">Experience</a> -->
+                <a href="portfolio.html" class="active">Projects</a>
+                <a href="education.html" class="active">Education</a>
+            </nav>
+
+        <a href="contact.html" class="Contact">Contact Me</a>
+    </header>
+    <div class="container">
+        <h1><span>Contact</span> Me</h1>
+        <form action="#">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="8" required></textarea>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+
+    
+    <!-- inline css-->  
+    <section class="link">
+        <h2 style="color: black;">Social Account</h2>
+        <p>Visit my <a href="https://github.com/yashp021" target="_blank">Github</a> profile for more information.</p>
+    </section>
+
+    <!--   footer     -->
+    <footer class="footer"> 
+
+        <p class="copyright">&copy; 2024 Yash Patel | All rights reserved</p>
+
+    </footer>
+</body>
+</html>

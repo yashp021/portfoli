@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfoli-Website</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- css -->
+    <style>
+        .header{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 35px 12%;
+            background: black;
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            }
+        .logo{
+            font-size: 20px;
+            color: white;
+            font-weight: 600;
+            }
+        span{
+            color: orangered;
+            }
+        .navbar a{
+            font-size: 15px;
+            color: aliceblue;
+            font-weight: 500;
+            margin: 0 20px;
+            border-bottom: 3px solid transparent;
+
+            }
+        .Contact{
+            padding: 10px 20px;
+            background-color: white;
+            color: black;
+            border-bottom: 3px solid transparent;
+            border-radius:8px;
+            font-size: 15px;
+            font-weight: 600;
+            }
+        
+
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <!--nav bar-->
+        <a href="#" class="logo"><span>YASH</span>PATEL</a>
+            <nav class="navbar">
+                <a href="index.html" class="active">Portfolio</a>
+                <a href="about.html" class="active">About US</a>
+                <!-- <a href="#" class="active">Experience</a> -->
+                <a href="portfolio.html" class="active">Projects</a>
+                <a href="education.html" class="active">Education</a>
+            </nav>
+
+        <a href="contact.html" class="Contact">Contact Me</a>
+    </header>
+
+    <section class="home">
+        <div class="home-content">
+
+            <!-- inline css-->
+            <h3 style="font-size: 42px;">Hi</h3>
+            <h1 style="font-size: 55px;">I'm <span>Yash<br></span>a Software Developer</h1>
+            <p style="text-align: justify;">
+                Welcome to my portfolio! I'm a passionate Full Stack & Software Developer focused on creating clean, responsive, and user-friendly digital experiences. I work across both frontend and backend using technologies like Java, JavaScript, Node.js, Express.js, Django, HTML, CSS, TailwindCSS, Bootstrap, MySQL, and Tableau.
+
+With a background in <span style="color: orangered; font-weight: bold;">Computer Engineering </span> and hands-on experience building real-world applications, I enjoy crafting intuitive interfaces, developing efficient backend systems, and integrating APIs to deliver seamless functionality. I’m always exploring new tools and expanding my skill set to stay aligned with modern development practices.
+
+Explore my portfolio to see how I bring ideas to life through technology. Let’s build something impactful together!</p>
+
+
+            <div class="btn-box">
+                <button class="btn-1">Hire Me</button>
+            </div>
+        </div>
+
+        <div class="img-box">
+            <img src="./image/image.jpg" alt="photograph of me">
+
+        </div>    
+    </section>
+
+
+    <section class="about">
+        <div class="about-img">
+            <img src="./image/image2.jpg" alt="coding picture">
+         </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Software <span>Developer</span></h3>
+            <p><span style="font-weight: bold;color: orangered">PHONE NUMBER  </span>+1 289 681 4333</p><br>
+            <p style="font-size: 15px;">Aspiring Software Developer with  Full Stack Development skills and a passion for building efficient, user-focused applications. Proficient in HTML, CSS, JavaScript, Java, Bootstrap, Android, and MySQL, with backend experience using Node.js, and JavaFX.
+
+Completed real-world internships and academic projects, including a  cook-finder platform, map-based location services and more. Strong foundation in software design, responsive UI, and API integration. I love turning ideas into responsive, user-friendly interfaces and continuously learning new technologies to grow as a developer. I'm currently seeking opportunities to contribute to meaningful projects and expand my skills in a collaborative environment.
+        </div>
+    </section>
+
+    <!-- inline css-->  
+    <section class="link">
+        <h2 style="color: black;">Social Account</h2>
+        <p>Visit my <a href="https://github.com/yashp021" target="_blank">Github</a> profile for more information.</p>
+    </section>
+
+    <!--   footer     -->
+    <footer class="footer"> 
+
+        <p class="copyright">&copy; 2024 Yash Patel | All rights reserved</p>
+
+    </footer>
+    
+</body>
+</html>

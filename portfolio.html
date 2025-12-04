@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+            color: #333;
+        }
+        .container {
+            margin: 0 auto;
+            padding: 20px;
+            max-width: 1100px;
+        }
+        .portfolio-item {
+            background-color: #fdfcfc;
+            margin: 20px 0;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border-radius: solid  black 8px;
+            border: solid black 7px;
+        }
+        .portfolio-item img {
+            max-width: 60%;
+            height: 100%;
+            align-items: center;
+            margin-left: 200px;
+            border: solid black;
+           
+        }
+        .portfolio-item h3 {
+            margin-top: 0;
+        }
+        .portfolio-item p {
+            margin: 10px 0;
+            text-align: justify;
+            margin-top: 30px;
+        }
+        .caption {
+            font-size: 0.9em;
+            color: #000000;
+        }
+        span{
+            color: orangered;
+            }
+
+        .header{
+            /* position: fixed; */
+            top: 0;
+            left: 0;
+            width:auto;
+            padding: 35px 12%;
+            background: black;
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            }
+        .logo{
+            font-size: 20px;
+            color: white;
+            font-weight: 600;
+            }
+        span{
+            color: orangered;
+            font-weight: bold;
+        
+            }
+        .navbar a{
+            font-size: 15px;
+            color: aliceblue;
+            font-weight: 500;
+            margin: 0 20px;
+            border-bottom: 3px solid transparent;
+
+            }
+        .Contact{
+            padding: 10px 20px;
+            background-color: white;
+            color: black;
+            border-bottom: 3px solid transparent;
+            border-radius:8px;
+            font-size: 15px;
+            font-weight: 600;
+            }
+
+    </style>
+</head>
+<body>
+    <header class="header">
+        <!--nav bar-->
+        <a href="#" class="logo"><span>YASH</span>PATEL</a>
+            <nav class="navbar">
+                <a href="index.html" class="active">Portfolio</a>
+                <a href="about.html" class="active">About US</a>
+                <!-- <a href="#" class="active">Experience</a> -->
+                <a href="portfolio.html" class="active">Projects</a>
+                <a href="education.html" class="active">Education</a>
+            </nav>
+
+        <a href="contact.html" class="Contact">Contact Me</a>
+    </header>
+
+    <div class="container">
+        <!-- <h1>My Portfolio</h1> -->
+        <h1 style="font-size: 55px;" ><span>My</span><br></span>Projects</h1>
+           
+
+        <div class="portfolio-item">
+            <h3><span>Rently</span> Project</h3>
+            <img src="./image/image.png" alt="Project One">
+            <p class="caption">This <span>car rental website</span> project was designed to streamline the vehicle booking process for customers while providing a comprehensive administrative panel for the business. The platform allows users to easily search, filter, and book vehicles based on their preferences, such as car type, rental duration, and location. It features a responsive design to ensure seamless user experience across all devices. Key functionalities include real-time availability checks, secure payment processing, user account management, and an advanced booking system with automated notifications. The project was developed using modern web technologies including HTML5, CSS3, JavaScript. The outcome is a user-friendly, efficient, and scalable solution that meets the needs of both customers and the rental company.</div>
+
+        <!-- <div class="portfolio-item">
+            <h3><span>Project </span>Two</h3>
+            <img src="./image/cookwebsite.png" alt="Project Two">
+            <p class="caption">This <span>cook hiring website </span> project was designed to connect households and businesses with professional cooks and chefs. The platform allows users to search and hire culinary professionals based on their specific needs, such as cuisine specialty, availability, and location. Key features include detailed profiles for each cook, showcasing their experience, skills, certifications, and customer reviews. Users can post job listings, schedule interviews, and manage bookings through an intuitive dashboard. The website also offers secure payment processing and a rating system to ensure quality service. Developed with a focus on user experience, the site is built using Angular for the frontend and Ruby on Rails for the backend, providing a fast, reliable, and scalable solution. The result is an efficient and comprehensive platform that simplifies the process of finding and hiring top culinary talent.</div>         -->
+        <div class="portfolio-item">
+            <h3><span>Gasly</span> Project</h3>
+            <img src="./image/GALY1.png" alt="Project Three">
+            <p class="caption">This project <span>Gasly</span> is a web application that helps users quickly find nearby gas stations and the best routes using the TomTom Maps API. Built with HTML, CSS, and JavaScript, it provides real-time location tracking, an interactive map, and a smooth, responsive user experience. The project focuses on practical navigation features, clean UI design, and accurate mapping integration.</div>
+        <div class="portfolio-item">
+            <h3><span>Tableau </span> Dashboard</h3>
+            <img src="./image/Dahboard.png" alt="Project Three">
+            <p class="caption">Built an interactive<span> Tableau Business Intelligence dashboard</span> using a 930K+ TMDB movie dataset to analyze global movie production, genre performance, and revenue trends.
+
+Conducted data cleaning, modeling, and visualization to answer key analytical questions on movie output, genre success, and regional production patterns.
+Designed KPIs, maps, lollipop, bar, line, and donut charts to deliver actionable insights for industry decision-making.</div>
+        </div>
+        </div>
+        
+
+    <!-- inline css-->  
+    <section class="link">
+        <h2 style="color: black;">Social Account</h2>
+        <p>Visit my <a href="https://github.com/yashp021" target="_blank">Github</a> profile for more information.</p>
+    </section>
+
+    <!--   footer     -->
+    <footer class="footer"> 
+
+        <p class="copyright">&copy; 2024 Yash Patel | All rights reserved</p>
+
+    </footer>
+    
+</body>
+</html>
